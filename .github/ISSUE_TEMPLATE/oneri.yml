@@ -1,0 +1,26 @@
+name: Yeni tweak önerisi
+description: Yeni bir Windows ayarı veya araç önerin.
+title: "[Öneri]: "
+labels: [öneri]
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Ne yapar?
+      description: Ayarın kullanıcıya etkisini ve hangi koşulda yararlı olacağını yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Kaynak veya kanıt
+      description: Microsoft belgesi, sürücü belgesi veya güvenilir teknik kaynak bağlantısı ekleyin.
+    validations:
+      required: true
+  - type: textarea
+    id: revert
+    attributes:
+      label: Geri alma yolu
+      description: Ayar nasıl eski değerine dönecek? Varsayılan değer biliniyorsa belirtin.
+    validations:
+      required: true

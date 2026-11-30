@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: alacran-tweak-app
+
+    steps:
+      - uses: actions/checkout@v4
+      - name: Node.js kur
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: alacran-tweak-app/package-lock.json
+      - name: Ön yüz bağımlılıklarını kur
+        run: npm ci
+      - name: Ön yüzü derle
+        run: npm run build
+      - name: Ön yüz testlerini çalıştır
+        run: npm run test
+      - name: Rust stable kur
+        uses: dtolnay/rust-toolchain@stable
+      - name: Rust bağımlılık önbelleği
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: alacran-tweak-app/src-tauri
+      - name: Rust testlerini çalıştır
+        working-directory: alacran-tweak-app/src-tauri
+        run: cargo test

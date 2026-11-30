@@ -1,0 +1,42 @@
+name: Hata bildirimi
+description: Uygulamada karşılaştığınız bir hatayı bildirin.
+title: "[Hata]: "
+labels: [hata]
+body:
+  - type: markdown
+    attributes:
+      value: "Lütfen kişisel bilgi, seri numarası veya loglardaki hassas verileri eklemeyin."
+  - type: input
+    id: windows
+    attributes:
+      label: Windows sürümü
+      description: Örnek: Windows 11 23H2, derleme 22631.
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: Uygulama sürümü
+      description: Hakkında ekranındaki veya release sayfasındaki sürüm.
+    validations:
+      required: true
+  - type: input
+    id: setting
+    attributes:
+      label: Hangi ayar?
+      description: Kategori ve tweak adını yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Ne oldu?
+      description: Adımları, görünen hata metnini ve sonucu yazın.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ne bekliyordunuz?
+    validations:
+      required: true
