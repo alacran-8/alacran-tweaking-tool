@@ -9,7 +9,7 @@
 [![Lisans](https://img.shields.io/badge/Lisans-MIT-2b2b2b?style=for-the-badge)](LICENSE)
 [![CI](https://img.shields.io/github/actions/workflow/status/alacran-8/alacran-tweaking-tool/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/alacran-8/alacran-tweaking-tool/actions/workflows/ci.yml)
 
-**Türkçe** · [English](#-english)
+**Türkçe** · [English](#-english) · [Geliştiricinin portfolyosu](https://alacran.vercel.app)
 
 </div>
 
