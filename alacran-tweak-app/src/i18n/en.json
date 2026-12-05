@@ -185,7 +185,8 @@
       "font": "Typeface"
     },
     "github": "GitHub",
-    "releases": "Releases"
+    "releases": "Releases",
+    "developer": "Developer"
   },
   "tools": {
     "title": "Tools",

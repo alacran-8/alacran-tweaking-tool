@@ -31,6 +31,7 @@ pub const ALLOWED_LINKS: &[&str] = &[
     "https://github.com/alacran-8/alacran-tweaking-tool/releases",
     "mailto:zorseker.3322@gmail.com",
     "https://developer.microsoft.com/microsoft-edge/webview2/",
+    "https://alacran.vercel.app",
 ];
 
 /// Error sent to the frontend as `{ code, message }`.
@@ -687,7 +688,7 @@ mod tests {
         for ok in ALLOWED_LINKS {
             check_link(ok).unwrap();
         }
-        assert_eq!(ALLOWED_LINKS.len(), 7);
+        assert_eq!(ALLOWED_LINKS.len(), 8);
         check_link("https://kick.com/alacranfps").unwrap();
     }
 

@@ -12,6 +12,7 @@ import { pageHead, withSidebar } from "./layout";
 export const VERSION = "2.0.0";
 const GITHUB = "https://github.com/alacran-8/alacran-tweaking-tool";
 const RELEASES = "https://github.com/alacran-8/alacran-tweaking-tool/releases";
+const PORTFOLIO = "https://alacran.vercel.app";
 
 /** Bundled third-party code and its licence. */
 const LICENCES: [name: string, licence: string, roleKey: string][] = [
@@ -72,6 +73,6 @@ export async function renderAbout(el: HTMLElement): Promise<void> {
     ),
     h("h4", "group-head", t("about.licences")),
     lic,
-    h("div", "toolbar", link(GITHUB, "github", t("about.github")), link(RELEASES, "external", t("about.releases"))),
+    h("div", "toolbar", link(GITHUB, "github", t("about.github")), link(RELEASES, "external", t("about.releases")), link(PORTFOLIO, "globe", t("about.developer"))),
   );
 }
